@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charllys Matheus</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+    <!--font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&family=Joti+One&display=swap" rel="stylesheet">
+    <!--font-->
+
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+
+    <body>
+        <div class="card" id="card">
+  <div class="bg-layer" id="bgLayer"></div>
+  <div class="glow-circle" id="glowCircle"></div>
+
+  <div class="content" id="content">
+    <div class="header">
+      <div class="badge-icon" id="badgeIcon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+          <path d="M12 2L4 6v6c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6l-8-4z" fill="#111"/>
+        </svg>
+      </div>
+      <div class="country-flag" title="Brasil">
+        <svg viewBox="0 0 60 42" xmlns="http://www.w3.org/2000/svg">
+          <rect width="60" height="42" fill="#009639"/>
+          <polygon points="30,5 56,21 30,37 4,21" fill="#FEDF00"/>
+          <circle cx="30" cy="21" r="10" fill="#002776"/>
+        </svg>
+      </div>
+    </div>
+
+    <h1 class="name">CHARLLYS<span class="last">MATHEUS</span></h1>
+
+    <!-- Camada da foto do jogador vestindo a camisa do clube selecionado -->
+    <div class="photo-spacer">
+      <img class="player-photo" id="playerPhoto" src="" alt="Charllys Matheus">
+    </div>
+
+    <div class="position-pill" id="positionPill">
+      <span class="dot"></span>
+      <span id="positionLabel">Volante</span>
+    </div>
+
+    <div class="stats" id="stats">
+      <div class="stat-box">
+        <span class="label">Idade</span>
+        <span class="value" id="statAge">23</span>
+      </div>
+      <div class="stat-box">
+        <span class="label">Jogos</span>
+        <span class="value" id="statGames">241</span>
+      </div>
+      <div class="stat-box">
+        <span class="label">Gols</span>
+        <span class="value" id="statGoals">87</span>
+      </div>
+    </div>
+
+    <div class="club-carousel-wrap">
+      <button class="carousel-btn" id="scrollLeft" aria-label="Anterior">‹</button>
+      <div class="clubs-track" id="clubsTrack"></div>
+      <button class="carousel-btn" id="scrollRight" aria-label="Próximo">›</button>
+    </div>
+  </div>
+</div>
+
+    <script src="./js/app.js" defer></script>
+    </body>
+
+</html>
